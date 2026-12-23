@@ -1,0 +1,16 @@
+# Drift écrit ses classes (Exercise, Workout…) dans database.drift.dart, hors du combining_builder,
+# et avant riverpod_generator, qui en a besoin pour typer les providers.
+targets:
+  $default:
+    builders:
+      drift_dev:
+        enabled: false
+      drift_dev:not_shared:
+        enabled: true
+      drift_dev:preparing_builder:
+        enabled: true
+
+global_options:
+  drift_dev:not_shared:
+    runs_before:
+      - riverpod_generator

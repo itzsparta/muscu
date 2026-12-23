@@ -1,0 +1,6 @@
+{
+  "uuid": "muscu-widget@itzsparta",
+  "name": "Muscu",
+  "description": "Séances de la semaine et dernières séances de l'app Muscu, lues sur le Worker health-mcp.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"]
+}
